@@ -9,4 +9,7 @@ A. The code folding feature is provided by Visual Studio Code and not the PowerS
 **Q. How come PSReadline features like history recall don't work in the PowerShell Integrated Console.**<br>
 A. Integration of PSReadline into the PowerShell Integrated Console is currently being worked on.
 
+**Q. How do I debug my PowerShell script**<br>
+A. This topic is best covered in the following two Scripting Guys blog posts: [Debugging PowerShell script in Visual Studio Code – Part 1](https://blogs.technet.microsoft.com/heyscriptingguy/2017/02/06/debugging-powershell-script-in-visual-studio-code-part-1/) and [Part 2](https://blogs.technet.microsoft.com/heyscriptingguy/2017/02/13/debugging-powershell-script-in-visual-studio-code-part-2/)
+
 
