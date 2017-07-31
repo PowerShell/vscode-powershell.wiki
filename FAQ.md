@@ -12,4 +12,5 @@ A. Integration of PSReadline into the PowerShell Integrated Console is currently
 **Q. How do I debug my PowerShell script**<br>
 A. This topic is best covered in the following two Scripting Guys blog posts: [Debugging PowerShell script in Visual Studio Code – Part 1](https://blogs.technet.microsoft.com/heyscriptingguy/2017/02/06/debugging-powershell-script-in-visual-studio-code-part-1/) and [Part 2](https://blogs.technet.microsoft.com/heyscriptingguy/2017/02/13/debugging-powershell-script-in-visual-studio-code-part-2/)
 
-
+**Q. How to enable Verbose Logging ?**<br>
+A. To enable verbose logging open user settings (To open user settings, open the command palette and type `user settings`). Once your settings are open, search for `powershell.developer.editorServicesLogLevel` setting and set it to verbose.
