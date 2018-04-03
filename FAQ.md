@@ -1,9 +1,9 @@
 Here are answers to some of the common asked questions about the PowerShell extension for Visual Studio Code:
 
-**Q. The syntax colorization of parts of my PowerShell do not seem correct. Where do I file an issue about this?**
+**Q. The syntax colorization of parts of my PowerShell do not seem correct. Where do I file an issue about this?**<br>
 A. The syntax colorization for PowerShell is provided by the [EditorSyntax](https://github.com/PowerShell/editorsyntax) project on GitHub.  Please file issues related to syntax colorization on that project. 
 
-**Q. I see incorrect code style warnings/problems. Where to report them?**
+**Q. I see incorrect code style warnings/problems. Where to report them?**<br>
 A. If the warning message starts with `[PSScriptAnalyzer]`, then please report it in the PSScriptAnalyzer [here](https://github.com/PowerShell/PSScriptAnalyzer/issues/new).
 
 **Q. What is wrong with code folding in my PowerShell scripts?**<br>
