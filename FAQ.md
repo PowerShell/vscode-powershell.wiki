@@ -14,3 +14,6 @@ A. This topic is best covered in the following two Scripting Guys blog posts: [D
 
 **Q. How to enable Verbose Logging ?**<br>
 A. To enable verbose logging open user settings (To open user settings, open the command palette and type `user settings`). Once your settings are open, search for `powershell.developer.editorServicesLogLevel` setting and set it to verbose.
+
+**Q. Why is my window (Get-Credential, Connect-MsolService, Connect-AzAccount, Connect-AzureAd, etc) not appearing?**<br>
+A. Due to an [issue](https://github.com/Microsoft/vscode/issues/42356) in electron, windows spawned by Visual Studio Code do not appear above Visual Studio Code.
